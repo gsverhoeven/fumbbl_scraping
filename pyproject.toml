@@ -1,0 +1,4 @@
+[tool.pyright]
+autoSearchPaths = false
+exclude = ["raw/", "tourplay/"]
+ignore = ["raw/", "tourplay/"]
